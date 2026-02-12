@@ -104,7 +104,7 @@ button:focus-visible {
 }
 
 .container .rating-card .submit.active:hover {
-    background-color: var(--white-color);
+    background-color: #fff;
 }
 
 .container .rating-card .number-rating button,
