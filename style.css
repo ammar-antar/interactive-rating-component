@@ -1,0 +1,154 @@
+html {
+    font-size: 16px;
+}
+
+:root {
+    --primary-color: hsl(25, 97%, 53%);
+    --secondary-color: hsl(213, 19%, 18%);
+    --bg-color: hsl(216, 12%, 8%);
+    --info-color: hsl(217, 12%, 63%);
+    --white-color: hsl(0, 100%, 100%);
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Overpass", sans-serif;
+    color: var(--info-color);
+    background-color: var(--bg-color);
+    min-height: 100vh;
+    line-height: 1.6;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    justify-items: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 400px;
+    background-color: var(--secondary-color);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.container .rating-card .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container .rating-card .icon,
+.container .rating-card .number-rating button {
+    background-color: hsla(217, 12%, 63%, 0.1);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+.container .rating-card h1,
+.container .state-card h2 {
+    color: var(--white-color);
+    margin-top: 1.5rem;
+    font-size: 32px;
+}
+
+.container .rating-card p {
+    margin: 0.5rem 0 1.5rem;
+    font-size: 15px;
+}
+
+.container .rating-card .number-rating {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.container .rating-card .rating-trigger.active {
+    background-color: var(--white-color);
+    color: black;
+}
+
+.container .rating-card .number-rating button {
+    color: var(--white-color);
+    margin-bottom: 1.5rem;
+}
+
+.container .rating-card .number-rating button:hover {
+    background-color: var(--primary-color);
+    color: #000;
+}
+
+button:focus-visible {
+    outline: 2px solid var(--primary-color);
+}
+
+.container .rating-card .submit {
+    text-transform: uppercase;
+    width: 100%;
+    padding: 10px;
+    letter-spacing: 1.5px;
+    border-radius: 20px;
+    background-color: var(--primary-color);
+    opacity: 0.5;
+}
+
+.container .rating-card .submit.active {
+    opacity: 1;
+}
+
+.container .rating-card .number-rating button,
+.container .rating-card .submit {
+    border: none;
+    text-align: center;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+}
+
+/* state-card */
+.container .state-card {
+    display: none;
+    text-align: center;
+    opacity: 0;
+    transform: translateX(-20px);
+    transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+}
+
+.container .state-card.fade-in {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.container .state-card .result {
+    margin: 1.5rem auto;
+    background-color: hsla(217, 12%, 63%, 0.1);
+    width: fit-content;
+    font-size: 14px;
+    padding: 5px 15px;
+    text-transform: capitalize;
+    color: var(--primary-color);
+    border-radius: 20px;
+}
+
+.container .state-card p {
+    margin-top: 0.5rem;
+}
+
+/* footer */
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    padding: 10px;
+}
+
+.attribution a {
+    color: white;
+}
