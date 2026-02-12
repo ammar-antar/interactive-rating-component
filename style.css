@@ -103,6 +103,10 @@ button:focus-visible {
     opacity: 1;
 }
 
+.container .rating-card .submit.active:hover {
+    background-color: var(--white-color);
+}
+
 .container .rating-card .number-rating button,
 .container .rating-card .submit {
     border: none;

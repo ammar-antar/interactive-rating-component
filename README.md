@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-* Solution URL: [Add your GitHub link here]
-* Live Site URL: [Add your Vercel/GitHub Pages link here]
+* Solution URL: [https://github.com/ammar-antar/interactive-rating-component]
+* Live Site URL: [https://ammar-antar.github.io/interactive-rating-component]
 
 ## My process
 
@@ -79,6 +79,6 @@ I learned that you cannot animate `display: none`. Instead, I used `opacity` and
 ```
 ## Author
 
-* Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
+* Frontend Mentor - [@ammar-antar](https://www.frontendmentor.io/profile/yourusername)
 * Email - [ammar.antarh@gmail.com](mailto:ammar.antarh@gmail.com)
 
